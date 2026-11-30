@@ -3,7 +3,7 @@ name: no-bullshit-research
 license: MIT. See LICENSE.md
 metadata:
   author: "Bogusław Podhalicz (Hotkeys Supply)"
-  version: "2.4.1"
+  version: "2.4.2"
   languages: "en, pl"
 description: >
   Fact-checks before you send or publish, and research with sources. Checks a draft, post, deck, report or another AI's answer claim by claim, and answers research questions so that every number, date, quote and vendor claim is traced to a page Claude actually opened and date-checked, or labeled as uncertain, contradicted or dropped. Use when the output will be repeated to a client, team or audience, published, or used to make a decision: fact-checks ("check this," "is this true," "can I publish this"), research with sources, market data, vendor or tool comparisons, prices, laws and standards, "latest in X," due diligence. Especially in fast-moving fields (AI, tools, pricing, regulation) where last year's truth is already wrong. Not for a casual question about one well-known fact, creative writing, code, or editing the person's own text without a fact-check request.
@@ -127,7 +127,7 @@ For fast-moving topics, lead with date-bounded queries that include the **actual
 
 For every claim, find the **exact passage** in the fetched source that supports it, not "this page is generally about X." If the page talks around the claim but doesn't state it, it doesn't support it: find another source or drop the claim. If the source says something slightly different, rewrite the claim to match the source; don't stretch the source to fit the answer.
 
-Keep that passage: a short quote (under 15 words) goes into the sources table, so the person can check it in seconds. Where the page allows it, link straight to the passage with a text fragment (`#:~:text=`); rules in `REFERENCE.md`.
+Keep that passage: a short quote (under 15 words) goes into the sources table, so the person can check it in seconds. **The quote must back the exact claim it stands next to,** about the same subject, number and period: a true sentence from the same page about something else (another model, another year, another country) is not a passage for this claim. If the page gives the fact only in a table, chart or list and no sentence states it, don't quote: describe where it is ("table 'TÜV 2026', row Puma, 2–3 years: 5.2%") in the small line instead. Where the page allows it, link straight to the passage with a text fragment (`#:~:text=`); rules in `REFERENCE.md`.
 
 Numbers you **calculate** from sources (a percentage change, a currency conversion, a sum) are not in any source: run the arithmetic in code when code execution is available, show the formula with its cited inputs, and label the result 🧠 Inferred.
 
@@ -326,6 +326,7 @@ A clean "I don't know, here's why, here's what I tried" preserves trust. A confi
 - [ ] Today's date is established and shown; recency is judged against it.
 - [ ] Every number, date, name, study, and quote is cited or labeled. In Check mode, every checkable claim in the text has a row.
 - [ ] Every cited URL was actually fetched; every quoted passage actually exists on the page, word for word.
+- [ ] Every quoted passage backs the claim it stands next to: same subject, number and period. Re-read each pair before sending.
 - [ ] "Two independent sources" really are independent: they don't trace back to one origin.
 - [ ] Every key claim had a search for evidence against it, and the log says what turned up.
 - [ ] Every calculated number shows its formula and cited inputs, and is labeled 🧠.
@@ -350,4 +351,4 @@ The last question is the real test. If the answer is "yes, a little," go back an
 
 ---
 
-*No Bullshit Research v2.4.1 · MIT · Bogusław Podhalicz. Background, rationale, and install notes in `README.md`.*
+*No Bullshit Research v2.4.2 · MIT · Bogusław Podhalicz. Background, rationale, and install notes in `README.md`.*

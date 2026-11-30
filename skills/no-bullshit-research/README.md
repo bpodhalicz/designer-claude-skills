@@ -11,7 +11,7 @@ A free Claude skill that checks facts before you send or publish: a post, a deck
 
 Every answer opens with a confidence summary (a traffic-light bottom line, label counts and source dates) and ends with a sources table and a verification log.
 
-- **Version:** 2.4.1
+- **Version:** 2.4.2
 - **Languages:** answers in the language you write in
 - **License:** MIT, see `LICENSE.md`
 - **From:** Hotkeys Supply · hello@hotkeys.supply · more skills at https://hotkeys.supply
@@ -64,6 +64,11 @@ only as far as its abstract, and the claim it backs is marked partial. When the
 skill can't find a source, it says so and lists what it searched, instead of
 filling the gap. Passage links highlight the quote in Chrome, Edge and Safari;
 other browsers open the page normally.
+
+## What's new in 2.4.2
+- Every quoted passage has to back the exact claim next to it (same subject,
+  number and period). Facts that only appear in a table get their location
+  instead of a quote.
 
 ## What's new in 2.4.1
 - **What next** can include one option to learn the background, like what WCAG

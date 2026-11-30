@@ -118,7 +118,7 @@ If quick scope switched to full, render full scope and put the switch line (see 
 
 - [ ] The counts in the tiles match the rows and the log.
 - [ ] Every pill has an icon and a word; no emoji anywhere in the widget.
-- [ ] Every passage is quoted word for word from the fetched page. If you only have a summary of the page, not its exact words, show no quote: put what the source states in the small line under the title instead, so nothing that looks like a quote is paraphrased.
+- [ ] Every passage is quoted word for word from the fetched page, and it states the claim its source row backs (same subject, number, period). A fact that sits only in a table or chart gets a location line ("table, row Puma, 2–3 years"), not a quote. If you only have a summary of the page, not its exact words, show no quote: put what the source states in the small line under the title instead, so nothing that looks like a quote is paraphrased.
 - [ ] Source numbers run 1, 2, 3… in order of first use, with no gaps.
 - [ ] All labels are in the conversation's language.
 - [ ] The What next buttons are specific to this result and each sends a complete request.
