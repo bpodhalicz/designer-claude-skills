@@ -11,7 +11,7 @@ A free Claude skill for research you can repeat to a client, a team or an audien
 
 Every answer opens with a confidence summary (a traffic-light bottom line, label counts and source dates) and ends with a sources table and a verification log.
 
-- **Version:** 2.1.0
+- **Version:** 2.2.0
 - **Languages:** answers in the language you write in
 - **License:** MIT, see `LICENSE.md`
 - **From:** Hotkeys Supply · hello@hotkeys.supply
@@ -46,10 +46,12 @@ no-bullshit-research/
 ├── SKILL.md       # triggers, the two modes, the six-stage protocol, output formats, self-audit
 ├── REFERENCE.md   # situations (laws, statistics, calculations, quotes, sources that disagree), source independence, passage links, red flags
 ├── EXAMPLES.md    # one worked answer and one real fact-check
+├── templates/
+│   └── report-widget.md  # card layout for apps that show inline widgets
 ├── LICENSE.md
 └── README.md
 ```
-Claude reads `REFERENCE.md` and `EXAMPLES.md` only when a task needs them.
+Claude reads `REFERENCE.md`, `EXAMPLES.md` and the template only when a task needs them.
 `README.md` is for people and isn't loaded.
 
 ## Good to know
@@ -59,6 +61,19 @@ only as far as its abstract, and the claim it backs is marked partial. When the
 skill can't find a source, it says so and lists what it searched, instead of
 filling the gap. Passage links highlight the quote in Chrome, Edge and Safari;
 other browsers open the page normally.
+
+## What's new in 2.2.0
+- **Report as cards** in apps that show inline widgets (claude.ai, Claude
+  Desktop): verdict and counts first, then what to fix with a ready sentence,
+  verified claims folded into one line each, sources with the quoted passage,
+  and the log. Claude Code and plain chat keep the Markdown report.
+- **Partial** has its own icon in the cards: a half-filled circle.
+- Headings and labels in your language, not only the answer.
+- In Check mode only the claims to fix get a full row; verified ones fold into
+  one line.
+- Several reports of one origin count as one: if the origin can't be opened,
+  a key claim stays partial.
+- Sources are numbered in order with no gaps; the date checked appears once.
 
 ## What's new in 2.1.0
 - **Check mode:** fact-checks text you already have, claim by claim, with a
