@@ -84,7 +84,7 @@ Use these exact strings in English and Polish; translate them for any other lang
 ## Worth knowing and What next
 
 - **Worth knowing** (icon `ti-bulb`): a card after the answer card (Answer mode) or after "Verified" (Check mode). One row per item, 14px text with its label pill and source chips, 14px between rows, hairline above each. Leave the card out when `SKILL.md` gives no items.
-- **What next** (icon `ti-route`): the last card, after the log. Description from Words, then 2–3 buttons stacked, full width, left-aligned text, 14px, padding 10px 14px, `border: 0.5px solid var(--border-strong)`, radius `--radius`, 8px apart, each ending with ↗. Each button calls `sendPrompt()` with the full follow-up request written as the person would ask it ("Sprawdź liczbę 55 kryteriów w specyfikacji W3C"). Outside the widget, after it, ask the one-line question from `SKILL.md` in plain text.
+- **What next** (icon `ti-route`): the last card, after the log. Description from Words, then 2–3 buttons stacked, full width, left-aligned text, 14px, padding 10px 14px, `border: 0.5px solid var(--border-strong)`, radius `--radius`, 8px apart, each ending with ↗. Each button calls `sendPrompt()` with the full follow-up request written as the person would ask it ("Sprawdź liczbę 55 kryteriów w specyfikacji W3C"). A "learn the background" option, when present, goes last and starts with an icon `ti-school` instead of the arrow at the end ("Czym jest WCAG i czym różnią się poziomy A, AA i AAA"). Outside the widget, after it, ask the one-line question from `SKILL.md` in plain text.
 - In quick scope both go inside card 2 ("Sources and log"): "Worth knowing" rows above the sources, the buttons last.
 
 ## Re-check line

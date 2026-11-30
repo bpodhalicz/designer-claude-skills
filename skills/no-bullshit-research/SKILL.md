@@ -3,7 +3,7 @@ name: no-bullshit-research
 license: MIT. See LICENSE.md
 metadata:
   author: "Bogusław Podhalicz (Hotkeys Supply)"
-  version: "2.4.0"
+  version: "2.4.1"
   languages: "en, pl"
 description: >
   Fact-checks before you send or publish, and research with sources. Checks a draft, post, deck, report or another AI's answer claim by claim, and answers research questions so that every number, date, quote and vendor claim is traced to a page Claude actually opened and date-checked, or labeled as uncertain, contradicted or dropped. Use when the output will be repeated to a client, team or audience, published, or used to make a decision: fact-checks ("check this," "is this true," "can I publish this"), research with sources, market data, vendor or tool comparisons, prices, laws and standards, "latest in X," due diligence. Especially in fast-moving fields (AI, tools, pricing, regulation) where last year's truth is already wrong. Not for a casual question about one well-known fact, creative writing, code, or editing the person's own text without a fact-check request.
@@ -178,6 +178,7 @@ End every report with 2–3 concrete next steps the person can pick, written for
 - Widen or narrow the scope ("Check the remaining 6 claims," "Compare with Germany").
 - Set up a re-check when there's a "Re-check after" date.
 - A paste-ready version for an email, document or deck (full scope).
+- Learn the background: when the answer rests on a term, standard or concept the person didn't use themselves or that is specialist (WCAG, a11y, a harmonised standard, CAGR), offer one option to explain it in plain words with its official source ("Explain what WCAG is and how its levels A, AA and AAA differ"). One such option at most, and only when the topic has one.
 
 Then ask in one short line which one they want, or what they plan to do with the result, so the next step fits it. In the widget these are buttons (see the template); in Markdown, a short numbered list and the question. Never more than 3 options.
 
@@ -349,4 +350,4 @@ The last question is the real test. If the answer is "yes, a little," go back an
 
 ---
 
-*No Bullshit Research v2.4.0 · MIT · Bogusław Podhalicz. Background, rationale, and install notes in `README.md`.*
+*No Bullshit Research v2.4.1 · MIT · Bogusław Podhalicz. Background, rationale, and install notes in `README.md`.*
