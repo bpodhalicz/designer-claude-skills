@@ -3,7 +3,7 @@ name: no-bullshit-research
 license: MIT. See LICENSE.md
 metadata:
   author: "Bogusław Podhalicz (Hotkeys Supply)"
-  version: "2.3.0"
+  version: "2.4.0"
   languages: "en, pl"
 description: >
   Fact-checks before you send or publish, and research with sources. Checks a draft, post, deck, report or another AI's answer claim by claim, and answers research questions so that every number, date, quote and vendor claim is traced to a page Claude actually opened and date-checked, or labeled as uncertain, contradicted or dropped. Use when the output will be repeated to a client, team or audience, published, or used to make a decision: fact-checks ("check this," "is this true," "can I publish this"), research with sources, market data, vendor or tool comparisons, prices, laws and standards, "latest in X," due diligence. Especially in fast-moving fields (AI, tools, pricing, regulation) where last year's truth is already wrong. Not for a casual question about one well-known fact, creative writing, code, or editing the person's own text without a fact-check request.
@@ -156,7 +156,30 @@ Then label every factual claim with one of five labels:
 - **Source numbers.** Number sources in order of first use, 1, 2, 3… with no gaps, after the draft is final. List only sources the output cites; a source you fetched and didn't use goes in the log, not the table.
 - **Dates.** The date you checked goes once, in the Freshness line. Give a per-source "accessed" date only for a source checked on a different day.
 - **No promotion.** The report carries no links, footers or mentions of the skill's author or shop.
-- **Paste-ready version.** After a full report, offer in one short line a plain-text version to paste into an email, document or deck: the answer or corrected sentences with sources as footnotes, no labels or log. Write it only if the person says yes.
+- **Paste-ready version.** One of the "What next" options after a full report: a plain-text version to paste into an email, document or deck, with the answer or corrected sentences and sources as footnotes, no labels or log. Write it only if the person picks it.
+
+## Worth knowing
+
+The person asked one thing, but the answer often sits next to facts that change how they'll use it: a deadline or transition period, an exception, a related obligation, a newer version on the way, a common misreading, a cost or risk they didn't ask about. While researching, note these. Add **at most 3** (at most 2 in quick scope) under "Worth knowing", after the answer, only if each one passes all of these:
+
+- It would change what the person does with the answer (not just "interesting").
+- It came up in sources you fetched for this task, or one targeted search found it.
+- It went through the same protocol: fetched, exact passage, recency, label, source number.
+- It isn't already in the answer.
+
+One sentence each, with its label and source. If nothing passes, leave the section out; never pad it. In Check mode, "Worth knowing" holds facts the text doesn't mention but its readers would need (for example: "the post says the law applies from 2025; it doesn't mention the 2030 transition for existing services").
+
+## What next
+
+End every report with 2–3 concrete next steps the person can pick, written for this result, not generic. Choose from what the report actually left open:
+
+- Deepen a claim that ended ❓ or ⚠️ ("Check the 55-criteria count against the W3C spec").
+- Check the source behind a key number directly (the register, the filing, the original study).
+- Widen or narrow the scope ("Check the remaining 6 claims," "Compare with Germany").
+- Set up a re-check when there's a "Re-check after" date.
+- A paste-ready version for an email, document or deck (full scope).
+
+Then ask in one short line which one they want, or what they plan to do with the result, so the next step fits it. In the widget these are buttons (see the template); in Markdown, a short numbered list and the question. Never more than 3 options.
 
 ## Re-check after
 
@@ -181,7 +204,7 @@ Sources
 
 **Check mode, quick:** the verdict line ("🟡 Fix 1 sentence"), the claims that need a fix as before → after with what the source says and its marker, then "✅ Verified:" in one line, the sources and the three required log items as above.
 
-Leave out the separate answer blocks, the full log categories that are empty, and the "why this shape" commentary. Never leave out a label, a passage, a source date or the counter-evidence line.
+Then "Worth knowing" (at most 2 items) and "What next" (2–3 options and the question), as in full scope. Leave out the separate answer blocks, the full log categories that are empty, and the "why this shape" commentary. Never leave out a label, a passage, a source date or the counter-evidence line.
 
 ## Output format: Answer mode (full scope)
 
@@ -318,10 +341,12 @@ A clean "I don't know, here's why, here's what I tried" preserves trust. A confi
 - [ ] Quick scope: every claim it covers went through the same stages as in full scope; nothing was shortened except the report.
 - [ ] A claim that depends on a pending event has a "Re-check after" line.
 - [ ] No promotion, footer or author link anywhere in the report.
+- [ ] "Worth knowing" items each change what the person does, are sourced and labeled, and number 3 or fewer (2 in quick scope); none is padding.
+- [ ] The report ends with 2–3 "What next" options specific to this result, and one question.
 - [ ] **If the person repeated this publicly and someone fact-checked it line by line, would I be embarrassed?**
 
 The last question is the real test. If the answer is "yes, a little," go back and fix it.
 
 ---
 
-*No Bullshit Research v2.3.0 · MIT · Bogusław Podhalicz. Background, rationale, and install notes in `README.md`.*
+*No Bullshit Research v2.4.0 · MIT · Bogusław Podhalicz. Background, rationale, and install notes in `README.md`.*
