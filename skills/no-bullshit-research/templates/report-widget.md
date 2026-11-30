@@ -45,6 +45,8 @@ Use these exact strings in English and Polish; translate them for any other lang
 |---|---|---|
 | Card 1 title, Answer mode | Answer summary | Podsumowanie odpowiedzi |
 | Card 1 title, Check mode | Check summary | Podsumowanie sprawdzenia |
+| Label above the quote, Answer mode | Request | Zapytanie |
+| Label above the quote, Check mode | Checked text | Sprawdzany tekst |
 | Card 2 title, Answer mode | Answer in detail | Odpowiedź w szczegółach |
 | Card 2 title, Check mode | To fix | Do poprawy |
 | Card 2 description, Check mode | What could hurt you after publishing comes first | Najpierw to, co może Ci zaszkodzić po publikacji |
@@ -74,7 +76,7 @@ Use these exact strings in English and Polish; translate them for any other lang
 
 ## Cards, Check mode
 
-1. **Check summary** (icon `ti-shield-check`). Header pill: the verdict. Under the header, the checked text's subject in one small line ("A LinkedIn post about the EAA"), then the opening of the checked text in the quote container (`--surface-1`, `--font-voice` 16px, padding 12px 14px, 16px below), at most two lines with an ellipsis. Then the bottom line, the count tiles (verified, partial, contradicted, unverified; add inferred only if non-zero), and the freshness line with `ti-calendar`: checked date, newest and oldest source, topic velocity.
+1. **Check summary** (icon `ti-shield-check`). Header pill: the verdict. Under the header, the label "Checked text" (12.5px, `--text-secondary`, 6px above the quote) and the opening of the checked text in the quote container (`--surface-1`, `--font-voice` 16px, padding 12px 14px, 16px below), at most two lines with an ellipsis. Then the bottom line, the count tiles (verified, partial, contradicted, unverified; add inferred only if non-zero), and the freshness line with `ti-calendar`: checked date, newest and oldest source, topic velocity.
 2. **To fix** (icon `ti-pencil`), only if anything isn't verified. Header pill: the count. Description: "What could hurt you after publishing comes first." One row per claim, ordered by importance: left column the verdict pill and, 10px below, the area in a small label (dates, numbers, law, product…); right column the person's sentence as a quote, then "What the sources say" with source chips, then "Fix" with the corrected sentence in weight 500.
 3. **Verified** (icon `ti-circle-check`). Header pill: the count. One compact row per claim: the claim in a few words on the left, its source chips on the right, 12px vertical padding. Under the rows, "Not checkable:" and the items, in one small line.
 4. **Sources** (icon `ti-books`). Description: "Click a title to open the page with the passage highlighted." One row per source: number chip, then the title as a link (text-fragment URL where it applies), a small line with organization · date · status pill, then the passage as a voice-font quote. If there are more than 5 sources, show the 5 that back the most important claims and a "+ N more sources" line, then list the rest in the same format after it.
@@ -82,7 +84,7 @@ Use these exact strings in English and Polish; translate them for any other lang
 
 ## Cards, Answer mode
 
-1. **Answer summary** (icon `ti-shield-check`). Header pill: the verdict. Under the header, the person's question word for word in the quote container (`--surface-1`, `--font-voice` 16px, line-height 1.55, padding 12px 14px, radius `--radius`, 16px below). Then the bottom line, count tiles and the freshness line, as in Check mode.
+1. **Answer summary** (icon `ti-shield-check`). Header pill: the verdict. Under the header, the label "Request" (12.5px, `--text-secondary`, 6px above the quote), then the person's question word for word in the quote container (`--surface-1`, `--font-voice` 16px, line-height 1.55, padding 12px 14px, radius `--radius`, 16px below). Then the bottom line, count tiles and the freshness line, as in Check mode.
 2. **Answer in detail** (icon `ti-message-circle`). The answer itself in short blocks, each with a bold lead-in phrase (weight 500) and 14px between blocks. A claim that isn't verified carries its label pill at the end of its sentence; source chips follow the block.
 3. **Sources** and 4. **Verification log**, as in Check mode.
 
