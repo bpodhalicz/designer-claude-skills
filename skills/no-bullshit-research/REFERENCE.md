@@ -7,6 +7,7 @@ Situational playbook and detail that isn't needed for every answer. Read the sec
 - Handling specific situations (latest/recent · fast-moving tech · company/product · laws and standards · quotes · statistics · calculations · disagreement · checking another AI's answer · hurry · many tool calls)
 - Source independence and circular citations
 - Linking straight to the passage (text fragments)
+- Free primary sources for data that is often paywalled
 - Full source-quality red-flag catalog
 - No web access in this session
 - Working with a knowledge cutoff
@@ -112,6 +113,17 @@ A text-fragment link opens the page and highlights the quoted words, so the pers
 - Keep the fragment short and distinctive (4–8 words). If the words appear more than once on the page, add a following word or two.
 - Supported in Chrome, Edge and Safari when the person clicks the link; other browsers just open the page, so the link never breaks. Before linking, confirm the exact words are in the page's visible text (a fetched summary can paraphrase). Don't use fragments for PDFs (most viewers ignore them) or pages that render text after load; link the plain URL and give the page or section number instead.
 - If the page already has a `#anchor`, the fragment replaces it: `page#:~:text=…`.
+
+## Free primary sources for data that is often paywalled
+
+When a ranking, market report or company database is closed, the underlying facts often sit in a free official source. Point the person there, or use it yourself:
+
+- **Company finances and registrations:** the national business register (Poland: KRS and its Repository of Financial Documents, CEIDG; UK: Companies House; US: SEC EDGAR for listed companies; most EU states: their national register, linked from the European e-Justice portal).
+- **Statistics:** the national statistics office (Poland: GUS; EU: Eurostat; UK: ONS; US: Census Bureau, BLS).
+- **Laws and standards:** the official journal or legislation portal (EU: EUR-Lex and the Official Journal; Poland: ISAP, Dziennik Ustaw), the standards body's catalogue for which version is in force.
+- **Listed companies:** the company's own annual and quarterly reports and stock exchange filings.
+
+A ranking built from these sources (for example a site that sorts register data) is a secondary source: cite it as an aggregator, and check one or two key figures against the register when they carry the answer.
 
 ## Full source-quality red-flag catalog
 

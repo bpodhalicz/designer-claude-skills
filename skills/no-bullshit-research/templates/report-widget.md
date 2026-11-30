@@ -61,6 +61,9 @@ Use these exact strings in English and Polish; translate them for any other lang
 | Freshness line | Checked [date] · newest source [date] · oldest [date] · topic velocity: high / medium / low | Sprawdzone [data] · najnowsze źródło [data] · najstarsze [data] · tempo zmian: wysokie / średnie / niskie |
 | More sources | + N more sources | + N kolejnych źródeł |
 | None | none | brak |
+| Re-check line | Re-check after [date]: [what may change] | Sprawdź ponownie po [data]: [co może się zmienić] |
+| Quick scope, card 2 | Sources and log | Źródła i dziennik |
+| Switch to full | Switched to a full check: [reason] | Przełączam na pełne sprawdzenie: [powód] |
 
 ## Spacing (don't tighten)
 
@@ -74,7 +77,20 @@ Use these exact strings in English and Polish; translate them for any other lang
 - Source chips: `--font-mono` 11px, `--bg-neutral`, padding 2px 7px, radius 6px, 4px apart, on their own line 8px below the text they back.
 - Count tiles: `--bg-neutral`, radius `--radius`, padding 12px 14px, number 22px weight 500, the label pill 8px below it; a responsive grid (min 110px per tile), 10px gap, 20px above and below.
 
-## Cards, Check mode
+## Re-check line
+
+When `SKILL.md` calls for "Re-check after", show it in the first card directly under the freshness line: icon `ti-calendar-event`, 13px, `--text-warning`, one line ("Sprawdź ponownie po 16.12.2026: planowany wpis normy do Dziennika Urzędowego UE").
+
+## Cards, quick scope
+
+Two cards, nothing else. Same spacing, labels and colours as full scope.
+
+1. **Answer summary** or **Check summary**, as in full scope, with these differences: the answer (Answer mode) or the claims to fix with before → after (Check mode) sit in this card, right after the quote container, as short blocks with their label pills and source chips; then one row of small label pills instead of count tiles, each with its icon from Labels and the count in the word ("3 potwierdzone", "1 częściowo"), only non-zero labels, plus unverified always; then the freshness line and, if needed, the re-check line.
+2. **Sources and log** (icon `ti-books`): the source rows as in full scope, then under a hairline the three required log rows (unverified, dropped, counter-evidence), each one line.
+
+If quick scope switched to full, render full scope and put the switch line (see Words) under the first card's header.
+
+## Cards, Check mode (full scope)
 
 1. **Check summary** (icon `ti-shield-check`). Header pill: the verdict. Under the header, the label "Checked text" (12.5px, `--text-secondary`, 6px above the quote) and the opening of the checked text in the quote container (`--surface-1`, `--font-voice` 16px, padding 12px 14px, 16px below), at most two lines with an ellipsis. Then the bottom line, the count tiles (verified, partial, contradicted, unverified; add inferred only if non-zero), and the freshness line with `ti-calendar`: checked date, newest and oldest source, topic velocity.
 2. **To fix** (icon `ti-pencil`), only if anything isn't verified. Header pill: the count. Description: "What could hurt you after publishing comes first." One row per claim, ordered by importance: left column the verdict pill and, 10px below, the area in a small label (dates, numbers, law, product…); right column the person's sentence as a quote, then "What the sources say" with source chips, then "Fix" with the corrected sentence in weight 500.
@@ -82,7 +98,7 @@ Use these exact strings in English and Polish; translate them for any other lang
 4. **Sources** (icon `ti-books`). Description: "Click a title to open the page with the passage highlighted." One row per source: number chip, then the title as a link (text-fragment URL where it applies), a small line with organization · date · status pill, then the passage as a voice-font quote. If there are more than 5 sources, show the 5 that back the most important claims and a "+ N more sources" line, then list the rest in the same format after it.
 5. **Verification log** (icon `ti-receipt`). Description: "What else was checked and what couldn't be confirmed." One row per log line that has content, with the log pill on the left. The unverified, dropped and counter-evidence rows are always shown; write "none" when empty.
 
-## Cards, Answer mode
+## Cards, Answer mode (full scope)
 
 1. **Answer summary** (icon `ti-shield-check`). Header pill: the verdict. Under the header, the label "Request" (12.5px, `--text-secondary`, 6px above the quote), then the person's question word for word in the quote container (`--surface-1`, `--font-voice` 16px, line-height 1.55, padding 12px 14px, radius `--radius`, 16px below). Then the bottom line, count tiles and the freshness line, as in Check mode.
 2. **Answer in detail** (icon `ti-message-circle`). The answer itself in short blocks, each with a bold lead-in phrase (weight 500) and 14px between blocks. A claim that isn't verified carries its label pill at the end of its sentence; source chips follow the block.
