@@ -11,7 +11,7 @@ A free Claude skill that checks facts before you send or publish: a post, a deck
 
 Every answer opens with a confidence summary (a traffic-light bottom line, label counts and source dates) and ends with a sources table and a verification log.
 
-- **Version:** 2.3.0
+- **Version:** 2.4.0
 - **Languages:** answers in the language you write in
 - **License:** MIT, see `LICENSE.md`
 - **From:** Hotkeys Supply · hello@hotkeys.supply · more skills at https://hotkeys.supply
@@ -64,6 +64,13 @@ only as far as its abstract, and the claim it backs is marked partial. When the
 skill can't find a source, it says so and lists what it searched, instead of
 filling the gap. Passage links highlight the quote in Chrome, Edge and Safari;
 other browsers open the page normally.
+
+## What's new in 2.4.0
+- **Worth knowing:** up to 3 related facts that can change what you do with
+  the answer (a deadline, an exception, a change on the way), checked like the
+  rest.
+- **What next:** every report ends with 2–3 next steps for that result, such as
+  deepening an unconfirmed claim or getting a paste-ready version.
 
 ## What's new in 2.3.0
 - **Quick answers** for questions with 1–3 facts: the same verification

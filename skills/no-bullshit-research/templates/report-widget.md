@@ -64,6 +64,10 @@ Use these exact strings in English and Polish; translate them for any other lang
 | Re-check line | Re-check after [date]: [what may change] | Sprawdź ponownie po [data]: [co może się zmienić] |
 | Quick scope, card 2 | Sources and log | Źródła i dziennik |
 | Switch to full | Switched to a full check: [reason] | Przełączam na pełne sprawdzenie: [powód] |
+| Worth knowing card | Worth knowing | Warto wiedzieć |
+| Worth knowing description | Related facts that can change what you do with this answer | Powiązane fakty, które mogą zmienić to, co zrobisz z tą odpowiedzią |
+| What next card | What next | Co dalej |
+| What next description | Pick a next step, or tell me what you'll use this for | Wybierz kolejny krok albo napisz, do czego użyjesz wyniku |
 
 ## Spacing (don't tighten)
 
@@ -76,6 +80,12 @@ Use these exact strings in English and Polish; translate them for any other lang
 - Quotes (the person's sentence, a source's passage): `--font-voice`, 16px (15px for source passages), line-height 1.55. The person's sentence sits on `--surface-1` with `--radius` corners and padding 12px 14px, 16px below it.
 - Source chips: `--font-mono` 11px, `--bg-neutral`, padding 2px 7px, radius 6px, 4px apart, on their own line 8px below the text they back.
 - Count tiles: `--bg-neutral`, radius `--radius`, padding 12px 14px, number 22px weight 500, the label pill 8px below it; a responsive grid (min 110px per tile), 10px gap, 20px above and below.
+
+## Worth knowing and What next
+
+- **Worth knowing** (icon `ti-bulb`): a card after the answer card (Answer mode) or after "Verified" (Check mode). One row per item, 14px text with its label pill and source chips, 14px between rows, hairline above each. Leave the card out when `SKILL.md` gives no items.
+- **What next** (icon `ti-route`): the last card, after the log. Description from Words, then 2–3 buttons stacked, full width, left-aligned text, 14px, padding 10px 14px, `border: 0.5px solid var(--border-strong)`, radius `--radius`, 8px apart, each ending with ↗. Each button calls `sendPrompt()` with the full follow-up request written as the person would ask it ("Sprawdź liczbę 55 kryteriów w specyfikacji W3C"). Outside the widget, after it, ask the one-line question from `SKILL.md` in plain text.
+- In quick scope both go inside card 2 ("Sources and log"): "Worth knowing" rows above the sources, the buttons last.
 
 ## Re-check line
 
@@ -111,3 +121,4 @@ If quick scope switched to full, render full scope and put the switch line (see 
 - [ ] Every passage is quoted word for word from the fetched page. If you only have a summary of the page, not its exact words, show no quote: put what the source states in the small line under the title instead, so nothing that looks like a quote is paraphrased.
 - [ ] Source numbers run 1, 2, 3… in order of first use, with no gaps.
 - [ ] All labels are in the conversation's language.
+- [ ] The What next buttons are specific to this result and each sends a complete request.
