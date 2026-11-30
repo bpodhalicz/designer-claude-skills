@@ -1,6 +1,6 @@
 # no-bullshit-research
 
-A free Claude skill for research you can repeat to a client, a team or an audience, and for checking text before it goes out.
+A free Claude skill that checks facts before you send or publish: a post, a deck, a report or another AI's answer, claim by claim. It also answers research questions with sources you can repeat to a client, a team or an audience.
 
 - **Traces every claim** (numbers, dates, quotes, vendor features, what a law requires) to a page Claude actually opened and read, not a search snippet or its training data.
 - **Checks your text too:** paste a post, a deck or another AI's answer, and it checks each fact in it, marks what a source contradicts and gives you a corrected sentence.
@@ -11,10 +11,10 @@ A free Claude skill for research you can repeat to a client, a team or an audien
 
 Every answer opens with a confidence summary (a traffic-light bottom line, label counts and source dates) and ends with a sources table and a verification log.
 
-- **Version:** 2.2.0
+- **Version:** 2.3.0
 - **Languages:** answers in the language you write in
 - **License:** MIT, see `LICENSE.md`
-- **From:** Hotkeys Supply · hello@hotkeys.supply
+- **From:** Hotkeys Supply · hello@hotkeys.supply · more skills at https://hotkeys.supply
 
 ## Requirements
 - Any Claude plan with skills, including Free, and code execution turned on
@@ -37,8 +37,11 @@ Customize → Skills → **+** → Create skill → Upload a skill, and pick
 - `/no-bullshit-research fact-check this post before I publish it: [paste]`
 - `/no-bullshit-research check the sources in this ChatGPT answer: [paste]`
 
-The skill also starts on its own when an answer would contain numbers, dates,
-quotes or vendor claims, or when you ask whether a text holds up.
+A question with 1–3 facts gets a quick answer: the same checks, a shorter report. Larger checks, comparisons and anything "for a client" get the full report. Add "quick" or "full" to choose yourself.
+
+The skill also starts on its own when an answer is headed for a client, a
+publication or a decision, or when you ask whether a text holds up. It stays
+out of the way for casual questions about one well-known fact.
 
 ## What's inside
 ```
@@ -61,6 +64,21 @@ only as far as its abstract, and the claim it backs is marked partial. When the
 skill can't find a source, it says so and lists what it searched, instead of
 filling the gap. Passage links highlight the quote in Chrome, Edge and Safari;
 other browsers open the page normally.
+
+## What's new in 2.3.0
+- **Quick answers** for questions with 1–3 facts: the same verification
+  (sources opened, passages, a search for evidence against), a two-card
+  report. It switches to the full report when sources disagree or the check
+  grows.
+- **"Re-check after"** when an answer depends on something scheduled, like a
+  standard that isn't in force yet.
+- Starts less often: for material headed to a client, a publication or a
+  decision, not for every fact in a casual chat.
+- Check mode reads attached PDFs, Word files and slides, and points each fix
+  to its page or slide.
+- Pages behind a login or built by script: uses a browser when the session has
+  one, otherwise says so and points to a free official source.
+- Offers a plain-text version of a full report to paste into an email or deck.
 
 ## What's new in 2.2.0
 - **Report as cards** in apps that show inline widgets (claude.ai, Claude
