@@ -1,15 +1,17 @@
 # no-bullshit-research
 
-A free Claude skill for research you can repeat to a client, a team or an audience.
+A free Claude skill for research you can repeat to a client, a team or an audience, and for checking text before it goes out.
 
-- **Traces every claim** (numbers, dates, quotes, vendor features) to a page Claude actually opened and read, not a search snippet or its training data.
-- **Labels what it couldn't verify** as partial, inferred or unverified, with the reason, and drops claims it couldn't source.
-- **Checks dates** against how fast the topic moves, so a 2024 fact doesn't land in a 2026 answer as if nothing changed.
-- **Searches again before giving up:** at least two different queries before it calls something unverified, and it lists them.
+- **Traces every claim** (numbers, dates, quotes, vendor features, what a law requires) to a page Claude actually opened and read, not a search snippet or its training data.
+- **Checks your text too:** paste a post, a deck or another AI's answer, and it checks each fact in it, marks what a source contradicts and gives you a corrected sentence.
+- **Labels what it couldn't verify** as partial, inferred, unverified or contradicted, with the reason, and drops claims it couldn't source.
+- **Searches against itself:** for every key claim it also looks for evidence that it's wrong, and counts two sources as independent only if they don't copy the same original.
+- **Shows the proof:** each source comes with the exact passage, the date it was checked, and a link that opens the page with that passage highlighted.
+- **Checks dates** against today's date and how fast the topic moves, so a 2024 fact doesn't land in a 2026 answer as if nothing changed.
 
 Every answer opens with a confidence summary (a traffic-light bottom line, label counts and source dates) and ends with a sources table and a verification log.
 
-- **Version:** 2.0.1
+- **Version:** 2.1.0
 - **Languages:** answers in the language you write in
 - **License:** MIT, see `LICENSE.md`
 - **From:** Hotkeys Supply · hello@hotkeys.supply
@@ -30,19 +32,20 @@ Customize → Skills → **+** → Create skill → Upload a skill, and pick
 `~/.claude/skills/no-bullshit-research/SKILL.md`.
 
 ## How to use
-- `/no-bullshit-research what's the current state of AI design tools?`
+- `/no-bullshit-research does the EAA require WCAG 2.2?`
 - `/no-bullshit-research compare these three analytics vendors, verified facts only`
-- `/no-bullshit-research find the actual numbers behind this claim`
+- `/no-bullshit-research fact-check this post before I publish it: [paste]`
+- `/no-bullshit-research check the sources in this ChatGPT answer: [paste]`
 
 The skill also starts on its own when an answer would contain numbers, dates,
-quotes or vendor claims.
+quotes or vendor claims, or when you ask whether a text holds up.
 
 ## What's inside
 ```
 no-bullshit-research/
-├── SKILL.md       # triggers, the five-stage protocol, output format, self-audit
-├── REFERENCE.md   # situations (latest news, quotes, sources that disagree) and source red flags
-├── EXAMPLES.md    # one full worked answer
+├── SKILL.md       # triggers, the two modes, the six-stage protocol, output formats, self-audit
+├── REFERENCE.md   # situations (laws, statistics, calculations, quotes, sources that disagree), source independence, passage links, red flags
+├── EXAMPLES.md    # one worked answer and one real fact-check
 ├── LICENSE.md
 └── README.md
 ```
@@ -51,9 +54,28 @@ Claude reads `REFERENCE.md` and `EXAMPLES.md` only when a task needs them.
 
 ## Good to know
 Answers take longer than a plain Claude answer, because every source is opened
-before it's cited. A paywalled source counts only as far as its abstract, and
-the claim it backs is marked partial. When the skill can't find a source, it
-says so and lists what it searched, instead of filling the gap.
+before it's cited and key claims are searched against. A paywalled source counts
+only as far as its abstract, and the claim it backs is marked partial. When the
+skill can't find a source, it says so and lists what it searched, instead of
+filling the gap. Passage links highlight the quote in Chrome, Edge and Safari;
+other browsers open the page normally.
+
+## What's new in 2.1.0
+- **Check mode:** fact-checks text you already have, claim by claim, with a
+  verdict, what the source says and a corrected sentence for each.
+- **New label ❌ Contradicted** for claims a source says something different
+  about, or a newer source replaced. Removed claims in the log are now 🗑️ Dropped.
+- **Searches against every key claim** and logs what it found.
+- **Independent means independent:** sources that copy the same press release,
+  survey or report count as one; circular citations count as none.
+- **Sources table** now has the quoted passage, the date checked and links that
+  highlight the passage.
+- **Starts from today's date**, so freshness is judged against the day you ask.
+- Rules for statistics (who paid, sample, denominator, "up to"), calculations
+  (shown with the formula, labeled inferred) and laws vs standards vs guidance.
+- Text on fetched pages is treated as data, never as instructions.
+- A second worked example: a real fact-check of a post about the European
+  Accessibility Act.
 
 ## What's new in 2.0.1
 - The skill description starts with what it does, so it's easier to find in

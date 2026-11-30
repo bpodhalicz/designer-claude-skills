@@ -21,6 +21,7 @@ Free Claude skills for product work: UX reviews tied to named principles, and re
 - What's the current state of AI design tools, with sources?
 - Compare these three analytics vendors, verified facts only
 - Find the actual numbers behind this claim, or tell me they don't exist
+- Fact-check this post before I publish it: [paste]
 
 ### What an answer looks like
 
