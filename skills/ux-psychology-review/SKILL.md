@@ -13,7 +13,7 @@ description: >-
 license: MIT. See LICENSE.md
 metadata:
   author: "Bogusław Podhalicz (Hotkeys Supply)"
-  version: "1.3.0"
+  version: "1.3.1"
   languages: "en, pl"
 ---
 
@@ -36,7 +36,7 @@ All modes name principles explicitly. A recommendation like "add social proof ne
 
 These apply in every mode. Each one says why, so you can apply it to cases this file doesn't name.
 
-1. **Never invent a number.** No conversion lifts, percentages, effect sizes or study results from memory. People repeat these reviews to clients and teams, and one made-up figure discredits everything around it. Where a number would help, write `[metric to confirm]`.
+1. **Never invent a number or a piece of data.** No conversion lifts, percentages, effect sizes or study results from memory, and no made-up values, names, prices or dates in a proposed version of the screen. People repeat these reviews to clients and teams, and one made-up figure discredits everything around it. Where a number would help, write `[metric to confirm]`; where a proposed screen needs content you don't have, use a placeholder in square brackets, such as `[value]`.
 2. **Tie every finding to an element and one named principle.** The user should be able to point at the thing on the screen and look the principle up. A finding with neither is an opinion.
 3. **Keep the number of principles small:** 5 to 7 in a review, 3 to 5 in ideas and while building. An answer that names fifteen hides the three that matter.
 4. **Always check for dark patterns and say what you found, even "None found".** A missed dark pattern costs the people who use the product, and the team its users' trust.
@@ -120,6 +120,9 @@ Good design respects all four. Bad design fights one or more.
 
    ### Recommendations
    Ordered by priority. Each: concrete change → principle → the issue # it resolves.
+
+   ### Questions for the team
+   Only when the material contradicts itself or depends on data you can't see: one line per question. Leave out the section when there are none.
    ```
 
    **Priority** — use exactly one of:
@@ -133,6 +136,8 @@ Good design respects all four. Bad design fights one or more.
 
    2-5 issues is the usual range. Every *Must fix* gets a recommendation.
 
+   **When the material contradicts itself** (two labels for the same state, a value that disagrees with its description, dates that don't fit together), don't pick the version you think is right and don't build on either. Name both, say where each appears, and put it under *Questions for the team*. A review that quietly resolves a contradiction hides a decision someone else has to make.
+
 5. **Check the review before sending it.** Every box must pass:
    - [ ] Every issue names a specific element and one principle from the index. An issue you cannot point at in the artifact is marked *Assumed* or dropped.
    - [ ] No invented numbers: no conversion lifts, percentages or effect sizes unless the user supplied them or you name a source (see *Sources and certainty*). Where a number would help, write `[metric to confirm]`.
@@ -140,7 +145,17 @@ Good design respects all four. Bad design fights one or more.
    - [ ] *Dark pattern flags* is present, even when it says "None found."
    - [ ] Recommendations are ordered Must → Should → Could, and each points to an issue #.
    - [ ] The verdict is the first line and agrees with the issues: a *Must fix* means the screen isn't ready as it is.
+   - [ ] Any contradiction in the material is named under *Questions for the team*, not resolved silently.
    - [ ] The review reports; it does not redesign the screen or edit files unless the user asked for that.
+
+### When the user asks for alternative versions
+
+After a review, the user may ask for one or more alternative versions of the screen. This is a request to build, so the rule against redesigning doesn't apply to it.
+
+1. Make each alternative a different direction, not a variation in style. Typical pair: one that keeps the current structure and fixes the issues, and one that reorders the screen around the main action.
+2. For each alternative, say which issue numbers from the review it resolves, and which it leaves open.
+3. Use the product's own design system or components when they are available. Mark anything you built from scratch.
+4. Use placeholders for content you don't have (ground rule 1) and list them, so nobody ships a made-up value.
 
 ### When generating ideas
 
@@ -352,6 +367,8 @@ Common conversions to watch for:
 | Friction | Reduce on goal paths | Add to cancellation, refunds, account deletion |
 | Confirmshaming | (no ethical version) | "No thanks, I hate saving money" decline buttons |
 | Forced Continuity | (no ethical version) | Auto-renew with hidden cancel, free trials with no reminder |
+
+**High-stakes decisions** (health, money, legal status, safety): treat status labels and warnings as information, not pressure. No countdowns, no alarming colour or wording beyond what the facts support, nothing pre-selected that leads to a purchase, and the date or source of the information next to the claim it supports. A user who is scared into acting stops trusting the product once the fear fades.
 
 When reviewing, flag these explicitly — even if the user didn't ask. A "Dark pattern flags" line in the review with zero items is a reassuring signal too.
 

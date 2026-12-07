@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.1
+
+From a test review of a real screen with two alternative versions:
+
+- Contradictions in the material (two labels for one state, a value that disagrees with its description) are named under a new optional *Questions for the team* section instead of being resolved silently.
+- New mode, *When the user asks for alternative versions*: each alternative is a different direction, says which issues it resolves, uses the product's design system where available and placeholders for missing content.
+- Ground rule 1 now covers made-up data in proposed screens, not only numbers in the review.
+- Dark patterns: a paragraph on high-stakes decisions (health, money, legal status, safety).
+
 ## 1.3.0
 
 - New mode: *When building or changing UI*. When the agent writes or changes a screen, form or flow and nobody asked for a review, it picks 3 to 5 principles for that screen, uses them as constraints, refuses dark patterns with the honest version, and ends with at most 3 lines on the principles that changed a decision.

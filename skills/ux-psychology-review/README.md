@@ -20,7 +20,7 @@ design principles.
   or test write-up and flags designer-side biases (confirmation bias, anchoring,
   sunk cost, false consensus…) with the signal, a check and a concrete step.
 
-- **Version:** 1.3.0
+- **Version:** 1.3.1
 - **Languages:** answers in the language you write in
 - **License:** MIT, see `LICENSE.md`
 - **From:** Hotkeys Supply · hello@hotkeys.supply
