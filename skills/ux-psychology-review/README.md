@@ -14,6 +14,8 @@ design principles.
   concrete tactics with the principle behind them and when they backfire.
 - **Flags dark patterns** such as fake scarcity, pre-ticked opt-ins or
   confirmshaming, and suggests an honest version.
+- **Marks contested principles** (such as Choice Overload or the Zeigarnik
+  Effect) and says what to test instead of treating them as rules.
 - **Checks a team's decision:** reads a research synthesis, roadmap rationale
   or test write-up and flags designer-side biases (confirmation bias, anchoring,
   sunk cost, false consensus…) with the signal, a check and a concrete step.

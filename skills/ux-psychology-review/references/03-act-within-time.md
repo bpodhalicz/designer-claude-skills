@@ -46,13 +46,13 @@
 ## 77. Temptation Bundling
 *Pairing a "should" with a "want" raises adherence.*
 
-## 78. Decision Fatigue
+## 78. Decision Fatigue · Contested
 *Each choice depletes will. Reduce choices late in a flow.*
 
-## 79. Choice Overload
+## 79. Choice Overload · Contested
 *Too many options paralyze. Default + filter + recommend.*
 
-## 80. Paradox of Choice
+## 80. Paradox of Choice · Contested
 *More options often reduce satisfaction with the chosen one.*
 
 ## 81. Reactance
