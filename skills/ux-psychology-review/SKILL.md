@@ -1,22 +1,19 @@
 ---
 name: ux-psychology-review
 description: >-
-  Review UI and UX work against 106 named cognitive biases and design principles:
-  strengths, issues, dark patterns and fixes, each tied to a principle. Also generates
-  ideas and checks team decisions for bias. Use this skill whenever the user asks for a
-  UX review, design critique, conversion analysis, onboarding/checkout/pricing/paywall
-  feedback, "why might users drop off here," "how do I get users to X," or any product-
-  design task where human psychology matters. Also trigger when the user wants to check
-  a research synthesis, roadmap or design decision for team bias, brainstorm UX
-  improvements, evaluate a flow against best practices, name the principle behind a
-  pattern they've seen, or check a design for dark patterns. Don't wait for the user to
-  say "psychology" — design reviews and UX recommendations are this skill's bread and
-  butter even when phrased casually ("does this signup flow look ok?", "ideas for our
-  pricing page", "review this dashboard").
+  Reviews UI and UX work against named cognitive biases and design principles: strengths,
+  issues with a priority, dark-pattern flags and fixes, each tied to a principle you can
+  look up. Also applies the principles while an agent builds or changes a screen,
+  generates ideas for a UX goal, and checks a team's research or roadmap for bias. Use for
+  a UX review, design critique, "why do users drop off here", onboarding, checkout,
+  pricing or paywall feedback, dark-pattern checks, and when building a screen, form or
+  flow where user behavior matters. Don't wait for the word "psychology": "does this
+  signup flow look ok?" or "ideas for our pricing page" count too. Not for a WCAG audit,
+  scoring copy, or choosing colors and type.
 license: MIT. See LICENSE.md
 metadata:
   author: "Bogusław Podhalicz (Hotkeys Supply)"
-  version: "1.2.1"
+  version: "1.3.0"
   languages: "en, pl"
 ---
 
@@ -26,11 +23,12 @@ A working knowledge base of **106 cognitive biases and design principles** for r
 
 ## What this skill does
 
-Three jobs, often blended:
+Four jobs, often blended:
 
 1. **Review** — Given a design (screenshot, description, flow, or live URL), diagnose which principles it leverages well, which it violates, and which dark patterns it risks.
 2. **Generate** — Given a UX problem ("how do we improve activation", "what should the pricing page do"), propose concrete, principle-backed ideas.
-3. **Check a team's decision** — Given a research synthesis, decision log, roadmap rationale, test write-up or estimate, flag the designer-side biases that may be bending it (confirmation bias, anchoring, sunk cost, false consensus…), with the signal, a check and a concrete step.
+3. **Apply while building** — When the agent writes or changes a screen, form or flow and nobody asked for a review, use the principles as constraints and mention only the ones that changed a decision.
+4. **Check a team's decision** — Given a research synthesis, decision log, roadmap rationale, test write-up or estimate, flag the designer-side biases that may be bending it (confirmation bias, anchoring, sunk cost, false consensus…), with the signal, a check and a concrete step.
 
 All modes name principles explicitly. A recommendation like "add social proof near the CTA — this leverages the Bandwagon Effect and reduces decision anxiety" is more useful than an unattributed gut call, because the user can challenge it, extend it, or check it against literature.
 
@@ -116,6 +114,24 @@ The same biases that shape users shape the team that designs for them. Use this 
 4. **Say what looks solid**, then give a verdict: holds / holds after checks / revisit.
 
 Treat every flag as a risk to test, not an accusation. Never comment on individuals' motives.
+
+### When building or changing UI
+
+Use this when the agent writes or changes a screen, a form or a flow (in code, a prototype or a design file) and the user asked for the screen, not for a review. Someone who installed the skill in Claude Code, Cursor or Codex usually meets it here. The principles still decide what a good screen is, but a full report in the middle of building gets in the way, so this mode applies them quietly.
+
+1. **Name the screen's job in one line:** who uses it, the one task, the one primary action. If the request doesn't say, assume it and write the assumption in the note at the end. Every later choice is judged against this line.
+2. **Pick 3 to 5 principles for this screen** from `references/by-use-case.md`. Applying every principle evenly produces a generic screen; a few chosen for this job change real decisions.
+3. **Build with them as constraints.** Typical ones: one visually dominant action (Visual Hierarchy, Von Restorff Effect), grouping by spacing (Law of Proximity), a sensible pre-selected option (Default Effect), and designed loading, error and empty states (Feedback Loops).
+4. **Dark patterns override the request.** If the brief asks for fake urgency, a pre-ticked opt-in, confirmshaming or a hidden way to cancel, build the honest version and say why in one line (see *Dark patterns* below). The user can still decide; the skill doesn't build it silently.
+5. **End with a short note**, at most 3 lines, headed "Psychology notes": only principles that changed a decision, each as principle → what it changed. If none changed anything, leave the note out. Mentioning a principle that changed nothing is decoration.
+
+Don't run the review checklist or the review template in this mode, and don't restyle parts of the screen the user didn't ask about. If the user then asks to review the result, switch to *When reviewing a design*.
+
+<example>
+Psychology notes
+- Default Effect → the plan the page recommends is pre-selected; the others are one tap away.
+- Hick's Law → four plans cut to three; the fourth sits behind "Compare all plans".
+</example>
 
 ### When the user names a single principle
 
@@ -205,7 +221,7 @@ Each principle is listed with its category and a one-line summary; the same list
 
 | # | Principle | One-liner |
 |---|---|---|
-| 64 | Loss Aversion | Losing $10 hurts more than gaining $10 pleases. Frame accordingly. |
+| 64 | Loss Aversion | Losing 10 dollars hurts more than gaining 10 dollars pleases. Frame accordingly. |
 | 65 | Sunk Cost Fallacy | Past investment makes users reluctant to abandon a path. |
 | 66 | Default Effect | Whatever's pre-selected is what most users will keep. |
 | 67 | Status Quo Bias | Change feels risky. Inertia keeps users where they are. |

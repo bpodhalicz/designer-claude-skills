@@ -37,7 +37,7 @@ Users decide whether to pay. The framing of options dominates the choice.
 - **Anchoring Bias** — the first/most-prominent price frames everything else
 - **Decoy Effect** — a third, deliberately worse option makes a target option look better
 - **Centre-Stage Effect** — the middle plan in a row of 3 is perceived as the default
-- **Framing Effect** — "$10/month" lands differently than "$120/year"
+- **Framing Effect** — "10 dollars a month" lands differently than "120 dollars a year"
 - **Cashless Effect** — abstract payment (credits, points) reduces felt cost
 - **Loss Aversion** — frame upgrade as avoiding loss ("you'll lose access to…")
 - **Social Proof** — "most popular" tag on the target plan

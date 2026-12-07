@@ -7,6 +7,9 @@ design principles.
   dark-pattern flags and fixes, each tied to a named principle. Every issue
   gets a priority (Must fix / Should fix / Could improve) and says whether it
   was seen in the design or assumed.
+- **Applies the principles while building:** when the agent writes or changes
+  a screen, form or flow, it uses them as constraints and adds a short note
+  only for the principles that changed a decision. No report.
 - **Generates ideas** for a goal (activation, checkout, pricing, retention):
   concrete tactics with the principle behind them and when they backfire.
 - **Flags dark patterns** such as fake scarcity, pre-ticked opt-ins or
@@ -15,7 +18,7 @@ design principles.
   or test write-up and flags designer-side biases (confirmation bias, anchoring,
   sunk cost, false consensus…) with the signal, a check and a concrete step.
 
-- **Version:** 1.2.1
+- **Version:** 1.3.0
 - **Languages:** answers in the language you write in
 - **License:** MIT, see `LICENSE.md`
 - **From:** Hotkeys Supply · hello@hotkeys.supply

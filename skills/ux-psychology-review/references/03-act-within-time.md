@@ -5,7 +5,7 @@
 ---
 
 ## 64. Loss Aversion
-*Losing $10 hurts more than gaining $10 pleases. Frame accordingly.*
+*Losing 10 dollars hurts more than gaining 10 dollars pleases. Frame accordingly.*
 
 ## 65. Sunk Cost Fallacy
 *Past investment makes users reluctant to abandon a path.*
