@@ -52,6 +52,9 @@ npx skills add bpodhalicz/designer-claude-skills -g -a claude-code
 # one skill
 npx skills add bpodhalicz/designer-claude-skills --skill ux-psychology-review -g -a claude-code
 npx skills add bpodhalicz/designer-claude-skills --skill no-bullshit-research -g -a claude-code
+
+# get the latest version later
+npx skills update
 ```
 
 For other agents, swap `-a claude-code` for `-a cursor`, `-a codex`, `-a github-copilot` or `-a gemini-cli`. Drop `-g` to install into the current project only.
