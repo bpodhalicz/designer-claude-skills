@@ -16,7 +16,7 @@
 ## 4. Selective Attention
 *Users see what they're looking for and miss the rest.*
 
-## 5. Banner Blindness
+## 5. Banner Blindness · Contested
 *Anything that looks like an ad gets skipped, even when relevant.*
 
 ## 6. Fitts's Law
@@ -34,7 +34,7 @@
 ## 10. Von Restorff Effect
 *The element that stands out from a set is the one remembered.*
 
-## 11. Aesthetic-Usability Effect
+## 11. Aesthetic-Usability Effect · Contested
 *Pretty designs feel easier to use, even when they aren't.*
 
 ## 12. Progressive Disclosure
@@ -64,7 +64,7 @@
 ## 20. Framing Effect
 *The same fact lands differently depending on how it's worded ("90% fat free" vs "10% fat").*
 
-## 21. Priming Effect
+## 21. Priming Effect · Contested
 *Prior stimuli shape later perception. What the user saw 10 seconds ago matters.*
 
 ## 22. Nudge
@@ -82,7 +82,7 @@
 ## 26. Tesler's Law
 *Every system has irreducible complexity. Don't push it onto the user.*
 
-## 27. Decoy Effect
+## 27. Decoy Effect · Contested
 *Adding a clearly-worse option makes a target option look better.*
 
 ## 28. Attentional Bias

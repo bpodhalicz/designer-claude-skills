@@ -16,7 +16,7 @@
 ## 94. Recency Effect
 *The most recent item/interaction is most available in memory.*
 
-## 95. Zeigarnik Effect
+## 95. Zeigarnik Effect · Contested
 *Unfinished tasks linger in memory better than completed ones.*
 
 ## 96. Spacing Effect
@@ -28,7 +28,7 @@
 ## 98. Chunking
 *Group information into small clusters so people can hold it in working memory.*
 
-## 99. Miller's Law
+## 99. Miller's Law · Contested
 *"7 ± 2" is the classic figure; later research suggests about four chunks. Either way, don't ask the user to hold much.*
 
 ## 100. Storytelling Recall

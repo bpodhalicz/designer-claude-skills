@@ -8,7 +8,7 @@ Free Claude skills for product work: UX reviews tied to named principles, and re
 
 | Skill | What it does |
 |-------|--------------|
-| [`ux-psychology-review`](skills/ux-psychology-review) | Reviews a screenshot, a flow or a live page against 106 named cognitive biases and design principles. Lists strengths, issues with a priority, dark-pattern flags and fixes, each tied to a principle you can look up. Also checks a team's research synthesis or roadmap rationale for bias. |
+| [`ux-psychology-review`](skills/ux-psychology-review) | Reviews a screenshot, a flow or a live page against 106 named cognitive biases and design principles. Lists strengths, issues with a priority, dark-pattern flags and fixes, each tied to a principle you can look up. Also applies the principles while an agent builds a screen, adding a short note only where they changed a decision, and checks a team's research synthesis or roadmap rationale for bias. |
 | [`no-bullshit-research`](skills/no-bullshit-research) | Research where every number, date and quote is traced to a page Claude opened, labelled as uncertain, or dropped. Answers open with a confidence summary and end with a sources table and a verification log. |
 
 ### Example prompts
@@ -18,6 +18,7 @@ Free Claude skills for product work: UX reviews tied to named principles, and re
 - Why might users drop off on our pricing page?
 - Is this paywall using any dark patterns?
 - Check this research synthesis for bias
+- Build the plan picker step for our onboarding (in Claude Code or Cursor)
 
 `no-bullshit-research`
 - What's the current state of AI design tools, with sources?
