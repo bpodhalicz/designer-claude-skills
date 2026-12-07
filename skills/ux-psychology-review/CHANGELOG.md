@@ -10,6 +10,7 @@
 - Nine principles marked *Contested*, each with what is disputed and what to do instead, with sources.
 - A note on the count: a few principles appear in two stages on purpose.
 - EXAMPLES.md with five worked answers on invented products.
+- Tested on five cases before release (results kept outside the package). Two fixes from the test: questions are asked only when the goal can't be read from the material, and the principle limit now matches each mode.
 - "$10" examples written as "10 dollars". Claude Code can read `$1` followed by a digit as an argument placeholder and replace it when the skill is called with arguments.
 
 ## 1.2.1
