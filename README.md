@@ -1,4 +1,6 @@
-# Designer Claude Skills
+# Hotkeys Supply Skills
+
+[![skills.sh](https://skills.sh/b/bpodhalicz/hotkeys-supply-skills)](https://skills.sh/bpodhalicz/hotkeys-supply-skills)
 
 Free Claude skills for product work: UX reviews tied to named principles, and research where every claim is traced to a source. Made by Bogusław Podhalicz, published by [Hotkeys Supply](https://hotkeys.supply).
 
@@ -47,11 +49,11 @@ Freshness: newest source 2026-06 · oldest cited 2025-11 · topic velocity: high
 
 ```bash
 # both skills, for every Claude Code session
-npx skills add bpodhalicz/designer-claude-skills -g -a claude-code
+npx skills add bpodhalicz/hotkeys-supply-skills -g -a claude-code
 
 # one skill
-npx skills add bpodhalicz/designer-claude-skills --skill ux-psychology-review -g -a claude-code
-npx skills add bpodhalicz/designer-claude-skills --skill no-bullshit-research -g -a claude-code
+npx skills add bpodhalicz/hotkeys-supply-skills --skill ux-psychology-review -g -a claude-code
+npx skills add bpodhalicz/hotkeys-supply-skills --skill no-bullshit-research -g -a claude-code
 
 # get the latest version later
 npx skills update
