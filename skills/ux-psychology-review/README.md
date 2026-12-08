@@ -23,7 +23,7 @@ design principles.
 - **Version:** 1.3.1
 - **Languages:** answers in the language you write in
 - **License:** MIT, see `LICENSE.md`
-- **From:** Hotkeys Supply · hello@hotkeys.supply
+- **From:** Hotkeys Supply · hello@hotkeys.supply · more skills at https://hotkeys.supply
 
 ## Requirements
 - Any Claude plan with skills, including Free, and code execution turned on
